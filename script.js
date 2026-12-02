@@ -20,6 +20,8 @@ const translations = {
     typewriterCategory: "유의어 사전 / 크롬 확장 프로그램",
     naverdicDescription: "웹페이지에서 더블클릭하거나 드래그해 단어의 뜻을 확인합니다.",
     typewriterDescription: "작가를 위한, 말의 결을 찾는 사전",
+    threeKingdomsCategory: "지도 / 웹 앱",
+    threeKingdomsDescription: "지도로 읽는 삼국지",
     aboutKicker: "소개",
     aboutBodyJoiner: "",
     aboutBody:
@@ -48,6 +50,8 @@ const translations = {
     typewriterCategory: "Thesaurus / Chrome extension",
     naverdicDescription: "Double-click or select a word on a web page to look up its meaning.",
     typewriterDescription: "A dictionary for writers looking for the right nuance.",
+    threeKingdomsCategory: "Map / Web app",
+    threeKingdomsDescription: "Explore the Three Kingdoms through maps.",
     aboutKicker: "About",
     aboutBodyJoiner: " ",
     aboutBody:
