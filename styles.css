@@ -294,6 +294,10 @@ button:focus-visible {
   --product-accent: var(--red);
 }
 
+.product-three-kingdoms {
+  --product-accent: #8a5b24;
+}
+
 .product-index {
   width: 48px;
   flex: 0 0 48px;
