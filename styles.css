@@ -354,6 +354,13 @@ button:focus-visible {
   transform: translateX(3px);
 }
 
+/* Typewriter's title is Latin-only, so its optical center sits lower than the
+   mixed Korean titles; nudge the arrow down to match. */
+.product-typewriter .product-arrow-same {
+  position: relative;
+  top: 4px;
+}
+
 .product-category {
   flex: 0 0 auto;
   color: var(--product-accent);
