@@ -350,6 +350,10 @@ button:focus-visible {
   transform: translate(3px, -2px);
 }
 
+.product-row:hover .product-arrow-same {
+  transform: translateX(3px);
+}
+
 .product-category {
   flex: 0 0 auto;
   color: var(--product-accent);
